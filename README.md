@@ -2,8 +2,8 @@
 
 Public proof site for Vincent Kinney's AI-native product work, project catalog, and AI App Rescue Audit offer.
 
-- Live site: https://vpkdevs.github.io/website-vincent-kinney/
-- Source: https://github.com/VpkDevs/website-vincent-kinney
+- Live site: https://vpkdevs.github.io/vpk-portfolio/
+- Source: https://github.com/VpkDevs/vpk-portfolio
 - Deployment runbook: [DEPLOYMENT.md](./DEPLOYMENT.md) (extended customization guide: [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md))
 - Status: deployed, hardened, public; distribution and first paid audit are the next proof targets.
 
@@ -66,7 +66,7 @@ npm run check
 npm run build
 ```
 
-GitHub Pages static export (writes to `out/` with `/website-vincent-kinney` base path):
+GitHub Pages static export (writes to `out/` with `/vpk-portfolio` base path):
 
 ```bash
 GITHUB_PAGES=true npm run build

@@ -1,4 +1,4 @@
-export const REPO_SLUG = 'website-vincent-kinney'
+export const REPO_SLUG = 'vpk-portfolio'
 export const GITHUB_OWNER = 'VpkDevs'
 export const GITHUB_PROFILE_URL = `https://github.com/${GITHUB_OWNER}`
 export const REPO_URL = `${GITHUB_PROFILE_URL}/${REPO_SLUG}`

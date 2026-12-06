@@ -13,7 +13,7 @@ const basePath =
   process.env.NEXT_PUBLIC_BASE_PATH !== undefined
     ? normalizeBasePath(process.env.NEXT_PUBLIC_BASE_PATH)
     : isGitHubPages
-      ? '/website-vincent-kinney'
+      ? '/vpk-portfolio'
       : ''
 
 const securityHeaders = [
